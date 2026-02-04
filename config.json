@@ -1,0 +1,17 @@
+{
+  "cameras": [
+    {
+      "id": "163996",
+      "url": "https://infocar.dgt.es/etraffic/data/camaras/163996.jpg",
+      "name": "Camera 163996"
+    },
+    {
+      "id": "161042",
+      "url": "https://infocar.dgt.es/etraffic/data/camaras/161042.jpg",
+      "name": "Camera 161042"
+    }
+  ],
+  "check_interval_seconds": 30,
+  "change_threshold": 5.0,
+  "output_directory": "saved_images"
+}
