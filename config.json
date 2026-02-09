@@ -3,15 +3,25 @@
     {
       "id": "163996",
       "url": "https://infocar.dgt.es/etraffic/data/camaras/163996.jpg",
-      "name": "Camera 163996"
+      "name": "Puerto Navacerrada"
     },
     {
       "id": "161042",
       "url": "https://infocar.dgt.es/etraffic/data/camaras/161042.jpg",
-      "name": "Camera 161042"
+      "name": "Cotos"
+    },
+	{
+      "id": "618",
+      "url": "https://infocar.dgt.es/etraffic/data/camaras/618.jpg",
+      "name": "StoTomeDelPuerto"
+    },
+	{
+      "id": "163994",
+      "url": "https://infocar.dgt.es/etraffic/data/camaras/163994.jpg",
+      "name": "CruceNavacerrada"
     }
   ],
-  "check_interval_seconds": 30,
+  "check_interval_seconds": 120,
   "change_threshold": 5.0,
   "output_directory": "saved_images"
 }

@@ -74,7 +74,7 @@ class CameraMonitor:
         self.output_dir.mkdir(exist_ok=True)
         
         for camera in self.config['cameras']:
-            camera_dir = self.output_dir / f"camera_{camera['id']}"
+            camera_dir = self.output_dir / camera['name']
             camera_dir.mkdir(exist_ok=True)
         
         logger.info(f"Directorios de salida creados en: {self.output_dir.absolute()}")
@@ -153,7 +153,7 @@ class CameraMonitor:
         timestamp = datetime.now().strftime('%Y-%m-%d_%H-%M-%S')
         filename = f"{timestamp}.jpg"
         
-        camera_dir = self.output_dir / f"camera_{camera_id}"
+        camera_dir = self.output_dir / camera_name
         filepath = camera_dir / filename
         
         try:
